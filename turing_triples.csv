@@ -1,0 +1,1034 @@
+subject,predicate,predicateLabel,object,objectLabel,category
+wd:Q7251,P106,,Q82594,computer scientist,basic_info
+wd:Q7251,P106,,Q15442776,cryptographer,basic_info
+wd:Q7251,P19,,Q122744,Maida Vale,basic_info
+wd:Q7251,P21,,Q6581097,male,basic_info
+wd:Q7251,P27,,Q145,United Kingdom,basic_info
+wd:Q7251,P31,,Q5,human,basic_info
+wd:Q7251,P1477,,Alan Mathison Turing,,basic_info
+wd:Q7251,P569,,1912-06-23T00:00:00Z,,basic_info
+wd:Q7251,P101,,Q395,mathematics,academic_achievements
+wd:Q7251,P101,,Q8078,logic,academic_achievements
+wd:Q7251,P101,,Q8789,cryptography,academic_achievements
+wd:Q7251,P101,,Q21198,computer science,academic_achievements
+wd:Q7251,P101,,Q897511,cryptanalysis,academic_achievements
+wd:Q7251,P166,,Q10762848,Officer of the Order of the British Empire,academic_achievements
+wd:Q7251,P166,,Q15631401,Fellow of the Royal Society,academic_achievements
+wd:Q7251,P166,,Q1690167,Smith's Prize,academic_achievements
+wd:Q7251,P184,,Q92741,Alonzo Church,academic_achievements
+wd:Q7251,P69,,Q21578,Princeton University,academic_achievements
+wd:Q7251,P69,,Q2278254,Sherborne School,academic_achievements
+wd:Q7251,P69,,Q66135280,Hazlehurst Community Primary School,academic_achievements
+wd:Q7251,P69,,Q924289,King's College,academic_achievements
+wd:Q7251,P1066,,Q92741,Alonzo Church,academic_achievements
+wd:Q7251,P1412,,Q1860,English,academic_achievements
+wd:Q7251,P140,,Q7066,atheism,personal_life
+wd:Q7251,P22,,Q20895930,Julius Mathison Turing,personal_life
+wd:Q7251,P25,,Q20895935,Ethel Sara Stoney,personal_life
+wd:Q7251,P69,,Q66135280,Hazlehurst Community Primary School,personal_life
+wd:Q7251,P69,,Q21578,Princeton University,personal_life
+wd:Q7251,P69,,Q924289,King's College,personal_life
+wd:Q7251,P69,,Q2278254,Sherborne School,personal_life
+wd:Q7251,P1196,,Q10737,suicide,personal_life
+wd:Q7251,P570,,1954-06-07T00:00:00Z,,personal_life
+wd:Q7251,P166,,Q15631401,Fellow of the Royal Society,honors
+wd:Q7251,P166,,Q1690167,Smith's Prize,honors
+wd:Q7251,P166,,Q10762848,Officer of the Order of the British Empire,honors
+wd:Q7251,P101,,statement/Q7251-aeb58b99-4d04-514d-a47e-97a72b0fd092,,all_relations
+wd:Q7251,P101,,statement/Q7251-b236f0dd-470f-182a-2ebd-398bfc39830d,,all_relations
+wd:Q7251,P101,,statement/Q7251-cd44f1fa-40cb-fc5e-a1bf-1fad30936b5d,,all_relations
+wd:Q7251,P101,,statement/q7251-D0E4FA6F-3517-4E9F-85E7-7CFF5202C9FC,,all_relations
+wd:Q7251,P101,,statement/q7251-F9C4AF37-1832-4F3A-9BF5-997B8D7E6C9D,,all_relations
+wd:Q7251,P103,,statement/Q7251-0946b72d-4f4d-e308-4412-f57b7a7ab5d4,,all_relations
+wd:Q7251,P106,,statement/Q7251-20148010-7001-4C55-ACC4-C3A25831DC9D,,all_relations
+wd:Q7251,P106,,statement/q7251-3B5A69F7-2ECD-4A11-BC54-049CA7857F68,,all_relations
+wd:Q7251,P106,,statement/Q7251-438E17E3-995B-429A-9225-753C092E9A75,,all_relations
+wd:Q7251,P106,,statement/Q7251-8F3B2ADE-2C9A-4DB4-BCE1-DC980824D2E4,,all_relations
+wd:Q7251,P106,,statement/q7251-AEC3B7B4-52FA-489A-9E17-14AD967FFBE8,,all_relations
+wd:Q7251,P106,,statement/Q7251-b2b888f4-40f5-679a-9615-bca7efacf4eb,,all_relations
+wd:Q7251,P106,,statement/Q7251-C8F3B8A9-F650-4EB5-94CC-AF073B33CE11,,all_relations
+wd:Q7251,P106,,statement/Q7251-db301e6b-4986-1174-4e32-044909aa4451,,all_relations
+wd:Q7251,P108,,statement/Q7251-3219415D-3AD9-40E6-B151-0D77FAE3E923,,all_relations
+wd:Q7251,P108,,statement/Q7251-39e91241-4141-a43c-b08b-29c8b70d6c6d,,all_relations
+wd:Q7251,P108,,statement/Q7251-5c5c1b1c-40a4-b9c0-40a6-dfaccd56f273,,all_relations
+wd:Q7251,P108,,statement/Q7251-fa3926c2-405e-e510-523b-c8ab8277c3d8,,all_relations
+wd:Q7251,P109,,statement/Q7251-AA319F54-AA38-4032-B383-7CAA7CCEAD92,,all_relations
+wd:Q7251,P119,,statement/Q7251-912eb0f1-4c7f-3ad7-9b69-459b78b00478,,all_relations
+wd:Q7251,P140,,statement/Q7251-6A3C94B9-19F9-4671-8D14-8C82DE80D454,,all_relations
+wd:Q7251,P166,,statement/Q7251-6238E743-DF83-4802-B652-6C2CFAC9B62B,,all_relations
+wd:Q7251,P166,,statement/Q7251-65d79513-4759-842b-5551-2a105445fcfe,,all_relations
+wd:Q7251,P166,,statement/Q7251-9C81DED7-BF07-4214-90DD-B380F821186E,,all_relations
+wd:Q7251,P166,,statement/Q7251-d3091885-4d75-8356-5205-de9a7986217a,,all_relations
+wd:Q7251,P18,,statement/Q7251-2d5a95d6-4df3-4b56-3b83-f5581b092ec2,,all_relations
+wd:Q7251,P18,,statement/Q7251-B9FACF5F-9405-491A-AF14-096F72A8BC6C,,all_relations
+wd:Q7251,P184,,statement/q7251-95CEF7A4-D823-47D9-9EBE-AF1529E8A812,,all_relations
+wd:Q7251,P185,,statement/Q7251-f76934c4-e5d5-47a7-96d8-dd75adffb227,,all_relations
+wd:Q7251,P185,,statement/q7251-FC2B3383-A43A-40C5-BF19-0F98E4E372F1,,all_relations
+wd:Q7251,P19,,statement/q7251-BF793CC4-377D-4FC6-9B3A-BEE1641EE241,,all_relations
+wd:Q7251,P19,,statement/Q7251-d608d2c8-4e9b-4ac9-25f2-749985a80fea,,all_relations
+wd:Q7251,P20,,statement/q7251-2084C480-4906-44BA-91E9-D35409E7ED37,,all_relations
+wd:Q7251,P21,,statement/Q7251-0D19DB8A-E0F8-432C-A78F-BB2807989FA4,,all_relations
+wd:Q7251,P213,,statement/q7251-82CAF994-3A36-44D9-BC45-B7E8D419BDCC,,all_relations
+wd:Q7251,P214,,statement/q7251-6B90D5E8-74D4-4040-AF72-2B925AA0621B,,all_relations
+wd:Q7251,P22,,statement/Q7251-6414c20c-4261-7bae-5b4d-056e9acf2ee4,,all_relations
+wd:Q7251,P227,,statement/q7251-9AAB8B86-39F4-488C-9273-651C16ED03EE,,all_relations
+wd:Q7251,P244,,statement/q7251-D5DDA314-8454-484E-AF5B-66A8CC4993A2,,all_relations
+wd:Q7251,P25,,statement/Q7251-899faa29-435a-ae72-5102-4668f058f5a0,,all_relations
+wd:Q7251,P27,,statement/q7251-9EAE20B1-6186-43E5-90AC-F740A43CED52,,all_relations
+wd:Q7251,P31,,statement/Q7251-22FE0362-8887-417C-A9AC-81850399468C,,all_relations
+wd:Q7251,P69,,statement/Q7251-0d7020cb-4382-c4c8-8788-fb2cc9ed003b,,all_relations
+wd:Q7251,P69,,statement/q7251-184851D8-CEB6-436F-AF57-5A462E7DB55C,,all_relations
+wd:Q7251,P69,,statement/q7251-60019BFD-C7F6-4CD1-8545-91D3383AA8BF,,all_relations
+wd:Q7251,P69,,statement/Q7251-CCF34926-7F14-46C4-B4A2-BF2F4944A346,,all_relations
+wd:Q7251,P91,,statement/q7251-152AF535-A578-403A-8E4E-FA8BA1AA3AFB,,all_relations
+wd:Q7251,P1006,,statement/Q7251-23755891-74F3-42F1-95CB-92A5F87B7AA9,,all_relations
+wd:Q7251,P10069,,statement/Q7251-3C46D346-DC42-4F6B-A08B-9C7A2E7C4E29,,all_relations
+wd:Q7251,P10141,,statement/Q7251-96DCBDE2-5D88-423C-ABF6-F31BE19AB99D,,all_relations
+wd:Q7251,P1015,,statement/q7251-571c5ecd-4ef3-173e-c430-6b737edb5524,,all_relations
+wd:Q7251,P10227,,statement/q7251-7eb31c09-47a3-e9ea-971b-56fc97b87b26,,all_relations
+wd:Q7251,P10234,,statement/Q7251-765CE0F2-E005-4DAA-884B-C1802A4BF863,,all_relations
+wd:Q7251,P10242,,statement/Q7251-904C1DEE-BA90-4F13-8C89-882BEC611E47,,all_relations
+wd:Q7251,P1026,,statement/Q7251-034ee5d5-43c6-ce9e-a5ad-b6567cf6273d,,all_relations
+wd:Q7251,P10302,,statement/Q7251-57e376ff-5030-4156-bc3f-4b50fd1a776c,,all_relations
+wd:Q7251,P10387,,statement/Q7251-8F260663-D6C0-47D5-9A0B-70E4065C7205,,all_relations
+wd:Q7251,P10480,,statement/Q7251-0ADFF504-3A9F-4CE0-BEF7-5EDF91A5B926,,all_relations
+wd:Q7251,P1050,,statement/Q7251-A943C61B-AB31-43FE-AF53-893BABA6AAFC,,all_relations
+wd:Q7251,P10553,,statement/Q7251-9D30C24A-BAD0-4426-9D08-DE63E7EC0E42,,all_relations
+wd:Q7251,P10565,,statement/Q7251-8EAAD1C7-9AEE-4F76-84C6-37EB55F73125,,all_relations
+wd:Q7251,P1066,,statement/Q7251-E6C339FD-57A0-441C-99A6-555A23BA8AA9,,all_relations
+wd:Q7251,P10704,,statement/Q7251-2DF70E07-356D-4C27-B343-E5FE64FEC904,,all_relations
+wd:Q7251,P10757,,statement/Q7251-5628769f-41f7-16fa-3179-ac619ccf0397,,all_relations
+wd:Q7251,P10780,,statement/Q7251-611517FF-C802-49F3-AE13-4F651D12EDA3,,all_relations
+wd:Q7251,P10832,,statement/Q7251-e00f2bdb-4091-cf9c-4a83-bc4f34500cec,,all_relations
+wd:Q7251,P10899,,statement/Q7251-291f2c2c-4c0a-8f4e-a966-0881268aaf3c,,all_relations
+wd:Q7251,P11120,,statement/Q7251-7424D2D9-D7BA-4D91-A659-75A30D861BA7,,all_relations
+wd:Q7251,P11182,,statement/Q7251-09F19FC4-02D9-4E70-8C19-426D17C4C577,,all_relations
+wd:Q7251,P11194,,statement/Q7251-13F2FDAD-4EEE-49B4-BAD3-91B18395A7F2,,all_relations
+wd:Q7251,P11239,,statement/Q7251-058FBDBB-A0DC-4EDC-8049-6B7E7EF0B86D,,all_relations
+wd:Q7251,P11249,,statement/Q7251-5FA7E5F5-2A24-4264-BA0B-E9ACDEA3C238,,all_relations
+wd:Q7251,P11408,,statement/Q7251-20b614fb-4b48-9943-71a6-db9c99a651f4,,all_relations
+wd:Q7251,P11496,,statement/Q7251-444944A8-1F30-402F-B002-94CDE19B9FEA,,all_relations
+wd:Q7251,P1150,,statement/Q7251-1C838B31-5323-4BF9-A9F5-915774AE4A39,,all_relations
+wd:Q7251,P11514,,statement/Q7251-BB2B0EF1-F8DC-499A-B519-49B9401A4EC7,,all_relations
+wd:Q7251,P1153,,statement/Q7251-2f31dc54-48f9-65fa-da7e-12c247294d39,,all_relations
+wd:Q7251,P11686,,statement/Q7251-51316C4F-E4EE-443E-B27A-1741AA5E071B,,all_relations
+wd:Q7251,P1196,,statement/Q7251-92E4A8F3-B49B-46F8-A508-762A827D7E62,,all_relations
+wd:Q7251,P1207,,statement/Q7251-43E371F6-CDA6-4F7C-91C3-8442FDEB5458,,all_relations
+wd:Q7251,P12086,,statement/Q7251-E730743C-3BB1-4C39-BC3F-428C1C1F68B6,,all_relations
+wd:Q7251,P12385,,statement/Q7251-416db51c-7107-4ad5-81fa-c9dc4556f66a,,all_relations
+wd:Q7251,P12458,,statement/Q7251-3848E970-3E3C-4989-9883-7CC2D7C9A555,,all_relations
+wd:Q7251,P12582,,statement/Q7251-171D4BC6-A8AF-4548-AF4C-4F0C24253219,,all_relations
+wd:Q7251,P12597,,statement/Q7251-72C9DF07-042C-4649-A9E0-F8568D849CA2,,all_relations
+wd:Q7251,P1263,,statement/Q7251-BDB0351A-6C75-4B36-88B9-6C21B34D99E6,,all_relations
+wd:Q7251,P1273,,statement/Q7251-5FE3222A-C201-4EFC-B451-A5528B675789,,all_relations
+wd:Q7251,P1280,,statement/Q7251-348023C6-E4A9-4AC0-BB1D-4CC9EFE5834A,,all_relations
+wd:Q7251,P12800,,statement/Q7251-AE6019E3-A4C6-4796-A509-58C144C6BB58,,all_relations
+wd:Q7251,P1296,,statement/Q7251-E8BF8045-8AA1-4E4C-93A6-C29D3BAFB237,,all_relations
+wd:Q7251,P13049,,statement/Q7251-75C3151D-8F89-42BA-A8F7-C08F2A159935,,all_relations
+wd:Q7251,P1309,,statement/q7251-01a94a6a-4b87-6069-ee34-95892e722854,,all_relations
+wd:Q7251,P13166,,statement/Q7251-A5514D95-29EB-4BA9-AFDC-1B2FED83AB3F,,all_relations
+wd:Q7251,P1343,,statement/Q7251-42A4E2EC-423E-43E2-AB6A-3BFFC825E2EC,,all_relations
+wd:Q7251,P1343,,statement/Q7251-d67d2dd0-4e60-dc71-f33c-e3c0d5bca4eb,,all_relations
+wd:Q7251,P13591,,statement/Q7251-4721FBA6-8FD0-47C7-89F3-EC965DE9E3BD,,all_relations
+wd:Q7251,P13613,,statement/Q7251-A091FD02-9880-4B26-8518-5B8D441A0728,,all_relations
+wd:Q7251,P1368,,statement/q7251-2c1ea9ca-426e-a64b-2d36-c609a107a4d9,,all_relations
+wd:Q7251,P13834,,statement/Q7251-F40CEAA5-A113-4DD8-8637-EC3567C9098F,,all_relations
+wd:Q7251,P13951,,statement/Q7251-F995E6AB-91E4-4ABF-AC08-0BBCAFABF9DA,,all_relations
+wd:Q7251,P13951,,statement/Q7251-E88F6E3D-7B9D-4336-B667-318AAE408BFF,,all_relations
+wd:Q7251,P1399,,statement/Q7251-509cc08a-4ac2-b6e1-067f-44da37d39098,,all_relations
+wd:Q7251,P1412,,statement/Q7251-D93EBF44-BDF1-49A6-8E2E-44CB800ECBB9,,all_relations
+wd:Q7251,P1415,,statement/Q7251-20F1B2E6-1438-422D-BB21-5B2798839460,,all_relations
+wd:Q7251,P1417,,statement/Q7251-2802BAC4-DD03-4993-A748-8CC159DD9CE9,,all_relations
+wd:Q7251,P14178,,statement/Q7251-C5AD840E-B706-4D1C-A5C0-1AF1D8660729,,all_relations
+wd:Q7251,P1424,,statement/Q7251-1a45a1c2-05c5-43f5-82f9-a76b92127d13,,all_relations
+wd:Q7251,P1430,,statement/Q7251-AD5620B5-68DD-4B50-BC61-41753AF8C2A3,,all_relations
+wd:Q7251,P1477,,statement/Q7251-029bf7f3-4b1f-6325-613c-7560ef714997,,all_relations
+wd:Q7251,P1556,,statement/Q7251-52D4996D-CFB7-4ECE-9062-06143283C874,,all_relations
+wd:Q7251,P1559,,statement/Q7251-97E34970-2757-4459-B0C4-656F24CBFE1A,,all_relations
+wd:Q7251,P1563,,statement/Q7251-C8B1D418-6C9E-4ACA-AE04-3161125097D7,,all_relations
+wd:Q7251,P1580,,statement/Q7251-0ABB8B5D-FAAE-4ABE-8685-7D6E80703826,,all_relations
+wd:Q7251,P1617,,statement/Q7251-2DB438F0-B950-41ED-B9F6-7E125B16F561,,all_relations
+wd:Q7251,P1695,,statement/Q7251-a16d7369-f6e7-49ad-9681-9d565073d301,,all_relations
+wd:Q7251,P1741,,statement/Q7251-CA0C8EDD-D9E5-4660-81A8-6DB0051919C5,,all_relations
+wd:Q7251,P1801,,statement/Q7251-d9905ce7-49ed-6f10-ff8a-d04103130b84,,all_relations
+wd:Q7251,P1816,,statement/Q7251-6F086622-12B0-4A6E-9961-32EF2059EFA1,,all_relations
+wd:Q7251,P1819,,statement/Q7251-993DF7A7-2458-46C8-89D1-51A6C109687F,,all_relations
+wd:Q7251,P1830,,statement/Q7251-B2318E32-9F82-4649-96DF-71073FF7F13B,,all_relations
+wd:Q7251,P1960,,statement/Q7251-4e37a1a1-4661-9b70-de3f-02049e5db022,,all_relations
+wd:Q7251,P2021,,statement/Q7251-2331E9FA-6331-4F8A-9746-7CAC383AE6B6,,all_relations
+wd:Q7251,P2163,,statement/Q7251-2D4B4274-CBAC-409E-A8A0-F2E4B3FC4AA4,,all_relations
+wd:Q7251,P2188,,statement/Q7251-474b7d33-4791-5cd0-6c6f-4de64500d7f0,,all_relations
+wd:Q7251,P2381,,statement/Q7251-aed6c3fd-424d-a5ce-a65b-e2cfeb2695cd,,all_relations
+wd:Q7251,P2456,,statement/Q7251-dd5caa29-46da-dec4-7fe6-945d8ca13d48,,all_relations
+wd:Q7251,P2600,,statement/Q7251-e81605b3-4d7b-4cce-95de-b62164bf3844,,all_relations
+wd:Q7251,P2650,,statement/Q7251-2161134b-447a-986a-702e-e3462e4c3afe,,all_relations
+wd:Q7251,P2650,,statement/Q7251-7bb8609b-4ffb-9159-a8ad-3e5e4cdc9dae,,all_relations
+wd:Q7251,P2650,,statement/Q7251-e2045f0b-4033-25d4-f86b-b775ed28477e,,all_relations
+wd:Q7251,P268,,statement/q7251-F8C335AB-E6DD-45C6-AF18-F818725C5E37,,all_relations
+wd:Q7251,P269,,statement/q7251-898CF096-B53D-4965-B5C3-36A8410F80FF,,all_relations
+wd:Q7251,P271,,statement/q7251-2ac51e6e-4d80-d9e5-346e-18bcd4cdd454,,all_relations
+wd:Q7251,P2889,,statement/Q7251-6c8c1317-431e-4359-3605-d5c25089bcac,,all_relations
+wd:Q7251,P2924,,statement/Q7251-A15AB673-552D-40F1-B2BD-CE5BD4CEE513,,all_relations
+wd:Q7251,P2949,,statement/Q7251-A5C88F88-3E17-4834-A133-0DE468408CC0,,all_relations
+wd:Q7251,P3029,,statement/Q7251-A8691DA4-76E1-4A8B-998D-B30110B7AB46,,all_relations
+wd:Q7251,P3065,,statement/q7251-d2a739ea-4739-4fe4-a2b3-27559a26f115,,all_relations
+wd:Q7251,P3123,,statement/Q7251-92576D63-7522-4555-8FEF-03A795A87006,,all_relations
+wd:Q7251,P3219,,statement/Q7251-F371441C-F979-4E80-9530-CCEFA032C781,,all_relations
+wd:Q7251,P3222,,statement/Q7251-25008ABF-54B2-48A3-98F6-5E5D25AA3FFE,,all_relations
+wd:Q7251,P3348,,statement/Q7251-FA7C6705-14B8-4F71-9504-2FB9CB52794B,,all_relations
+wd:Q7251,P3365,,statement/Q7251-53FDC197-B581-437C-B221-2A1611F0CB08,,all_relations
+wd:Q7251,P3417,,statement/Q7251-87E67F52-4C82-4BBA-B5E4-84EF45EB37CB,,all_relations
+wd:Q7251,P3430,,statement/Q7251-D2601D9D-9843-45F2-8D3E-0C6B9555B005,,all_relations
+wd:Q7251,P345,,statement/Q7251-a4932296-40db-11de-652b-3f64b0cd1786,,all_relations
+wd:Q7251,P349,,statement/q7251-4C48DA24-B2BF-4104-97F4-A48B91B6DBBD,,all_relations
+wd:Q7251,P3553,,statement/Q7251-006d2501-4480-0d90-0a8e-f47eac48b52a,,all_relations
+wd:Q7251,P3630,,statement/Q7251-E4627858-28A7-428C-B698-770EB8C965E3,,all_relations
+wd:Q7251,P373,,statement/q7251-882E55C9-AD69-4282-9921-1C0DF831281E,,all_relations
+wd:Q7251,P3846,,statement/q7251-fd45d870-4505-5aef-0df4-179162072b58,,all_relations
+wd:Q7251,P396,,statement/Q7251-0151A9A2-C431-42F4-A92E-0D8535151B24,,all_relations
+wd:Q7251,P3987,,statement/Q7251-5F468B15-9F2C-4F71-AE89-692FCEE7D6D9,,all_relations
+wd:Q7251,P4012,,statement/Q7251-48b4300c-43b0-4767-61f5-324c6d4717d7,,all_relations
+wd:Q7251,P4252,,statement/Q7251-4BC4C3FA-EF1D-49C8-9E75-F76DB62F97E3,,all_relations
+wd:Q7251,P4342,,statement/Q7251-A136EA2D-BF4D-4E89-9640-1C2D9F5A53A1,,all_relations
+wd:Q7251,P4389,,statement/Q7251-d6887183-4633-1ed7-5275-f4ba22316eba,,all_relations
+wd:Q7251,P4431,,statement/Q7251-981efb71-4406-ae46-2269-5124467c25b2,,all_relations
+wd:Q7251,P451,,statement/Q7251-5b0e97dc-41a1-5a1e-4296-6aab893f9d19,,all_relations
+wd:Q7251,P4527,,statement/Q7251-373FEE9B-C2C2-4F81-B87D-9B7CA81829B2,,all_relations
+wd:Q7251,P4602,,statement/Q7251-3c4daf69-4676-a060-8f8e-0e5ff812a700,,all_relations
+wd:Q7251,P4619,,statement/q7251-d35ff9a2-4d7f-b45a-58c9-b2659a0950df,,all_relations
+wd:Q7251,P463,,statement/q7251-DB4F069D-3A9E-4E44-865F-8A4DAE41A2BE,,all_relations
+wd:Q7251,P4638,,statement/Q7251-931A6ABD-59F5-4967-95ED-619B6AF0CF06,,all_relations
+wd:Q7251,P485,,statement/Q7251-89aef3ef-4a12-ec5e-a165-6384df0b2029,,all_relations
+wd:Q7251,P485,,statement/Q7251-9d330b07-4217-367d-e41c-1bc6853bd15d,,all_relations
+wd:Q7251,P4955,,statement/Q7251-c2ffc739-4237-0b03-95d4-e1d787972ac6,,all_relations
+wd:Q7251,P4985,,statement/Q7251-8FAE833D-994D-4664-AEB8-7E885CF411D9,,all_relations
+wd:Q7251,P5008,,statement/Q7251-2CADD716-1FDF-4C2E-85FF-0CD4BD87C604,,all_relations
+wd:Q7251,P5008,,statement/Q7251-71F87838-CF50-4DD2-9048-18FDBF37B8DC,,all_relations
+wd:Q7251,P5008,,statement/Q7251-E1F28A5C-0FCB-4AC3-A320-08C84DB5F312,,all_relations
+wd:Q7251,P5019,,statement/Q7251-2D165091-AED8-43DE-8666-344F0180D1CE,,all_relations
+wd:Q7251,P5034,,statement/Q7251-0b7a5a6b-e33d-4c40-9948-2b4595e14f88,,all_relations
+wd:Q7251,P5063,,statement/Q7251-65FC0EB2-8AA8-4710-BEC4-FC701F06DE63,,all_relations
+wd:Q7251,P509,,statement/Q7251-12dd9c5c-48f6-00e9-30f4-938bbc6e8a30,,all_relations
+wd:Q7251,P535,,statement/q7251-8916C5BF-71A3-46B1-B64B-A87C6F016F92,,all_relations
+wd:Q7251,P5361,,statement/Q7251-F2B4FD1B-F6EE-4BDE-872E-EF1FCA99BAE9,,all_relations
+wd:Q7251,P5375,,statement/Q7251-1699760C-2DE0-4EA8-9B35-A2EEF66EB35C,,all_relations
+wd:Q7251,P5441,,statement/Q7251-C079063D-D172-4A90-89F5-0CE5F2F59ED2,,all_relations
+wd:Q7251,P549,,statement/q7251-764446E8-62C9-48C7-8AEA-3BAFF0B5EC0D,,all_relations
+wd:Q7251,P551,,statement/Q7251-056bcfd5-4fda-09a7-bb71-5b6af1951e82,,all_relations
+wd:Q7251,P551,,statement/Q7251-3f17f119-42de-b4a8-44aa-72441ba00bfd,,all_relations
+wd:Q7251,P5587,,statement/Q7251-30EF5A77-B448-421B-A50E-3DEE2EF2528C,,all_relations
+wd:Q7251,P5617,,statement/Q7251-75E92B5D-5DDF-4064-A3A0-8ADAF9CBAB1C,,all_relations
+wd:Q7251,P569,,statement/q7251-C2006BC3-A3AD-43F5-AE20-E0923A18AEEF,,all_relations
+wd:Q7251,P570,,statement/q7251-e7e4cd4c-4cd4-8332-fd94-7b7377887596,,all_relations
+wd:Q7251,P5731,,statement/Q7251-7CFEC2A5-C289-4642-836C-EB2E05CB8DB2,,all_relations
+wd:Q7251,P5905,,statement/Q7251-042F9968-06BE-4E7F-9862-833DDDC356A4,,all_relations
+wd:Q7251,P6058,,statement/Q7251-e0535d32-4772-15b4-ec65-8a259cbf3152,,all_relations
+wd:Q7251,P6104,,statement/Q7251-9A42497F-93FF-41A0-8E56-BBA995EF837E,,all_relations
+wd:Q7251,P6200,,statement/Q7251-09f07faf-de9d-42cc-bf54-1435cdb8de2a,,all_relations
+wd:Q7251,P6262,,statement/Q7251-8cf66a5b-47f5-a7bf-02ce-9fc26341b008,,all_relations
+wd:Q7251,P6262,,statement/Q7251-b8edeabf-4665-25b2-e3ad-11e3439b93fe,,all_relations
+wd:Q7251,P6262,,statement/Q7251-d8bc35e3-4545-5537-f80d-4b0fe152e680,,all_relations
+wd:Q7251,P6262,,statement/Q7251-e4f92b9d-4159-212e-8a93-670681a4d985,,all_relations
+wd:Q7251,P6262,,statement/Q7251-f3becc46-4d67-7ab0-721e-17d025466488,,all_relations
+wd:Q7251,P6385,,statement/Q7251-589a56ba-438a-9a81-8b7f-973c4ecc1a0e,,all_relations
+wd:Q7251,P6394,,statement/q7251-1cadb2b3-46b5-84ff-7aad-75c0863c99fb,,all_relations
+wd:Q7251,P6394,,statement/q7251-b0edf4e4-4d9a-f0c8-0972-c982b8eb4201,,all_relations
+wd:Q7251,P641,,statement/Q7251-CB57FBCD-1C24-4D14-961F-D61C72A65C9D,,all_relations
+wd:Q7251,P646,,statement/Q7251-FBBEEFEF-1BD3-4625-966C-94C44D375964,,all_relations
+wd:Q7251,P648,,statement/Q7251-9FDE154C-531D-4077-99DE-2882905881A7,,all_relations
+wd:Q7251,P6640,,statement/Q7251-A091A801-E9FC-47B1-8B67-F307C1747F33,,all_relations
+wd:Q7251,P6900,,statement/Q7251-8ec2d20c-4f1e-927a-2046-1d335a40537a,,all_relations
+wd:Q7251,P691,,statement/q7251-AD1D0AF2-DD2C-4708-AD56-AD22C47B3FF2,,all_relations
+wd:Q7251,P7029,,statement/q7251-0b389359-457f-971c-4b84-f9bbc10d40e1,,all_relations
+wd:Q7251,P7029,,statement/q7251-d8dcec67-401f-0e89-427c-cdf23aa6c153,,all_relations
+wd:Q7251,P7293,,statement/Q7251-D95EB868-5467-44F6-AFF8-5B90F5D8DCD4,,all_relations
+wd:Q7251,P7305,,statement/Q7251-954de927-4298-e2cb-b1f7-ed062f62413e,,all_relations
+wd:Q7251,P734,,statement/Q7251-7486ec64-480d-6d47-afe1-63f40fc4ece2,,all_relations
+wd:Q7251,P735,,statement/Q7251-BC540505-4344-4CB4-BA51-BE4D4F93CD60,,all_relations
+wd:Q7251,P735,,statement/Q7251-c7cf6b61-48d2-69ea-00b2-4b61026026f3,,all_relations
+wd:Q7251,P737,,statement/Q7251-5AD32093-5FD8-48EE-9F14-F0F2AFB9EB1F,,all_relations
+wd:Q7251,P7400,,statement/Q7251-c82f7ab0-4e08-f4f6-877c-0e94d09f762e,,all_relations
+wd:Q7251,P7666,,statement/Q7251-DF9CFA3A-FA0C-4DC7-87A2-929A92B197B9,,all_relations
+wd:Q7251,P7699,,statement/q7251-2c4ade70-4f54-6315-dae1-81d158a85800,,all_relations
+wd:Q7251,P7775,,statement/Q7251-99A878B9-2AAD-46A9-91C0-3BB2B14802A1,,all_relations
+wd:Q7251,P7781,,statement/Q7251-c6716d39-40b4-c9cd-1efb-1cce9752b17a,,all_relations
+wd:Q7251,P7902,,statement/Q7251-FB571827-D835-477F-ADA6-EE6EF4190F5E,,all_relations
+wd:Q7251,P7929,,statement/Q7251-704EABA8-D62C-4E57-A61C-8B6E9FFF4707,,all_relations
+wd:Q7251,P7982,,statement/Q7251-610F830C-2D9C-44A2-9EDA-03724B6D76D3,,all_relations
+wd:Q7251,P7993,,statement/Q7251-87BAC691-6FB4-4A21-9519-D63332C4DF3C,,all_relations
+wd:Q7251,P800,,statement/Q7251-0716b58d-405e-42ee-be22-2dea5167af31,,all_relations
+wd:Q7251,P800,,statement/Q7251-0cdfeedf-41c4-c321-5f1e-6603e6de663f,,all_relations
+wd:Q7251,P800,,statement/Q7251-0da7022d-45bd-1a0c-d77f-f3a28e20b29e,,all_relations
+wd:Q7251,P800,,statement/Q7251-0fe0e5e7-4d76-3a5d-e82c-fb119e0af5ea,,all_relations
+wd:Q7251,P800,,statement/Q7251-40e211df-4cd3-8d62-a562-3067ee35befc,,all_relations
+wd:Q7251,P800,,statement/Q7251-604581df-4b8a-401c-6faf-19de8da1c0b7,,all_relations
+wd:Q7251,P800,,statement/Q7251-6a43e36c-4823-8cdf-5879-e51a45bcaad9,,all_relations
+wd:Q7251,P800,,statement/Q7251-6cafd1a5-4a73-8553-1eb0-8283a9c808a8,,all_relations
+wd:Q7251,P800,,statement/Q7251-9dae69bd-4f8c-5571-3387-6af2cf3fe82e,,all_relations
+wd:Q7251,P800,,statement/Q7251-b7f74f9c-47ae-f144-06db-ffc90acc992a,,all_relations
+wd:Q7251,P800,,statement/Q7251-bd2fbe76-4128-440e-cc2e-f11f11038a09,,all_relations
+wd:Q7251,P800,,statement/Q7251-d6ce48d5-491a-e049-0a7a-ced010841c0b,,all_relations
+wd:Q7251,P800,,statement/Q7251-d9a6caa0-49e8-d91c-d67a-da5b5df460d9,,all_relations
+wd:Q7251,P800,,statement/Q7251-e2b49b96-47a6-179b-d62f-fa53c703eb53,,all_relations
+wd:Q7251,P800,,statement/Q7251-f7dbc789-4623-5a27-57d8-cb903ba07670,,all_relations
+wd:Q7251,P802,,statement/Q7251-609eef66-466e-3441-8d4c-9fbd4267fb32,,all_relations
+wd:Q7251,P8081,,statement/Q7251-B8DFCE09-0564-4441-90F3-B98F4AF1C53A,,all_relations
+wd:Q7251,P8094,,statement/Q7251-C03F130E-E613-459D-916E-BDAD530AC4B3,,all_relations
+wd:Q7251,P8168,,statement/Q7251-1C9BA14C-1B2A-48AC-93FA-DCE048A742EF,,all_relations
+wd:Q7251,P8179,,statement/q7251-4211ed4c-4421-a63c-8ce7-5189d59265e8,,all_relations
+wd:Q7251,P8189,,statement/q7251-9dc56f1f-4cb8-324a-a2e7-e46830045e05,,all_relations
+wd:Q7251,P8309,,statement/Q7251-491AC406-E423-438C-8F02-40F52221A889,,all_relations
+wd:Q7251,P8313,,statement/Q7251-E6A54B4E-ACCE-446D-8EF2-4B04374B73C4,,all_relations
+wd:Q7251,P8408,,statement/Q7251-328C8D02-4771-4C62-9575-B74880691FCB,,all_relations
+wd:Q7251,P856,,statement/Q7251-4768a071-44ae-71e6-5884-4d22bfe0f55e,,all_relations
+wd:Q7251,P8612,,statement/Q7251-c6823eaa-4772-0243-dec9-ff8ac9e9cca3,,all_relations
+wd:Q7251,P863,,statement/Q7251-4B1DE6FB-77FE-4D0C-8FA7-90CFF7A5B9A8,,all_relations
+wd:Q7251,P864,,statement/Q7251-2b39efda-477c-d5e2-f71b-fcc04504c485,,all_relations
+wd:Q7251,P8814,,statement/Q7251-DFF7C251-DD94-4C2F-B5CB-1B03165DCE6B,,all_relations
+wd:Q7251,P8849,,statement/Q7251-11BF8465-77F9-410D-AB2B-C68399643AB3,,all_relations
+wd:Q7251,P8914,,statement/Q7251-7290C6DF-8071-45A9-8A80-71F2198FACDD,,all_relations
+wd:Q7251,P8947,,statement/Q7251-F9D7F3B0-31FF-40BD-8DF4-4E1101B20FCD,,all_relations
+wd:Q7251,P9037,,statement/Q7251-0B6E7812-11A3-4EDC-9ABD-479D7866C060,,all_relations
+wd:Q7251,P906,,statement/Q7251-4E082C45-CAD4-4744-8D3C-93262AD978AF,,all_relations
+wd:Q7251,P910,,statement/Q7251-AF6AB85E-A841-442E-A0EF-50EF4A95CFE2,,all_relations
+wd:Q7251,P9171,,statement/q7251-d07b50cf-4e08-c25b-4059-7ad6f7d61874,,all_relations
+wd:Q7251,P9247,,statement/Q7251-F619F9ED-FA4A-4245-9E60-F180697AE201,,all_relations
+wd:Q7251,P9346,,statement/Q7251-AB259CED-4B9F-47D2-8E44-547B5FF4A99A,,all_relations
+wd:Q7251,P935,,statement/Q7251-CFFE701D-1608-434A-894F-1ACE6BFCB763,,all_relations
+wd:Q7251,P949,,statement/Q7251-6F9AFF9B-EC6D-44BC-8118-C59C0BED72B8,,all_relations
+wd:Q7251,P950,,statement/Q7251-15EA311D-E9B7-478F-8FA4-CD37B6CA13AE,,all_relations
+wd:Q7251,P9545,,statement/Q7251-f572a7f5-4368-7031-a76d-dc42304a3be5,,all_relations
+wd:Q7251,P9621,,statement/Q7251-4F59D1DB-8C17-4A99-8584-FB9231FB979A,,all_relations
+wd:Q7251,P973,,statement/Q7251-a67ba22f-4cc2-1c50-f56b-f51dca92d037,,all_relations
+wd:Q7251,P973,,statement/Q7251-bc779eba-404d-9377-7baf-cc8ac7d146a8,,all_relations
+wd:Q7251,P973,,statement/Q7251-d9f2bdc1-4a61-a5a3-155d-5f15c548510e,,all_relations
+wd:Q7251,P973,,statement/Q7251-E7E43E78-8910-4D5B-B228-8E23323A22B3,,all_relations
+wd:Q7251,P9918,,statement/Q7251-2F3FC43D-FC44-4100-8EC5-02EA6AFCF650,,all_relations
+wd:Q7251,P9964,,statement/Q7251-411FDBD6-D7E1-410D-951B-57CE2ADC6940,,all_relations
+wd:Q7251,P9984,,statement/Q7251-C9BADD41-94B7-4AC4-A6B6-06E5FE7E0D67,,all_relations
+wd:Q7251,P101,,Q395,mathematics,all_relations
+wd:Q7251,P101,,Q8078,logic,all_relations
+wd:Q7251,P101,,Q8789,cryptography,all_relations
+wd:Q7251,P101,,Q21198,computer science,all_relations
+wd:Q7251,P101,,Q897511,cryptanalysis,all_relations
+wd:Q7251,P103,,Q1860,English,all_relations
+wd:Q7251,P106,,Q82594,computer scientist,all_relations
+wd:Q7251,P106,,Q15442776,cryptographer,all_relations
+wd:Q7251,P108,,Q35794,University of Cambridge,all_relations
+wd:Q7251,P108,,Q220798,Government Communications Headquarters,all_relations
+wd:Q7251,P108,,Q867530,Victoria University of Manchester,all_relations
+wd:Q7251,P108,,Q1967606,National Physical Laboratory,all_relations
+wd:Q7251,P109,,http://commons.wikimedia.org/wiki/Special:FilePath/Alan%20Turing%20signature.svg,,all_relations
+wd:Q7251,P119,,Q8029331,Woking Crematorium,all_relations
+wd:Q7251,P140,,Q7066,atheism,all_relations
+wd:Q7251,P166,,Q1690167,Smith's Prize,all_relations
+wd:Q7251,P166,,Q15631401,Fellow of the Royal Society,all_relations
+wd:Q7251,P166,,Q10762848,Officer of the Order of the British Empire,all_relations
+wd:Q7251,P18,,http://commons.wikimedia.org/wiki/Special:FilePath/Alan%20Turing%20%281951%29%20%28crop%29.jpg,,all_relations
+wd:Q7251,P184,,Q92741,Alonzo Church,all_relations
+wd:Q7251,P185,,Q16493,Beatrice Helen Worsley,all_relations
+wd:Q7251,P185,,Q249984,Robin Gandy,all_relations
+wd:Q7251,P19,,Q122744,Maida Vale,all_relations
+wd:Q7251,P20,,Q2011497,Wilmslow,all_relations
+wd:Q7251,P21,,Q6581097,male,all_relations
+wd:Q7251,P213,,0000000110589902,,all_relations
+wd:Q7251,P214,,41887917,,all_relations
+wd:Q7251,P22,,Q20895930,Julius Mathison Turing,all_relations
+wd:Q7251,P227,,118802976,,all_relations
+wd:Q7251,P244,,n83171546,,all_relations
+wd:Q7251,P25,,Q20895935,Ethel Sara Stoney,all_relations
+wd:Q7251,P27,,Q145,United Kingdom,all_relations
+wd:Q7251,P31,,Q5,human,all_relations
+wd:Q7251,P69,,Q21578,Princeton University,all_relations
+wd:Q7251,P69,,Q924289,King's College,all_relations
+wd:Q7251,P69,,Q2278254,Sherborne School,all_relations
+wd:Q7251,P69,,Q66135280,Hazlehurst Community Primary School,all_relations
+wd:Q7251,P91,,Q6636,homosexuality,all_relations
+wd:Q7251,P1006,,070580685,,all_relations
+wd:Q7251,P10069,,48511,,all_relations
+wd:Q7251,P10141,,86208,,all_relations
+wd:Q7251,P1015,,90064316,,all_relations
+wd:Q7251,P10227,,vtls002682527,,all_relations
+wd:Q7251,P10234,,alan_turing,,all_relations
+wd:Q7251,P10242,,05750/eu_t_2204/t2204,,all_relations
+wd:Q7251,P1026,,Q7663875,,all_relations
+wd:Q7251,P10302,,alan-turing,,all_relations
+wd:Q7251,P10387,,147399,,all_relations
+wd:Q7251,P10480,,Actr45942,,all_relations
+wd:Q7251,P1050,,Q186676,stuttering,all_relations
+wd:Q7251,P10553,,229794858,,all_relations
+wd:Q7251,P10565,,147147,,all_relations
+wd:Q7251,P1066,,Q92741,Alonzo Church,all_relations
+wd:Q7251,P10704,,1955.0019,,all_relations
+wd:Q7251,P10757,,3028,,all_relations
+wd:Q7251,P10780,,alan-turing,,all_relations
+wd:Q7251,P10832,,E39PBJtGYtTjqWfttCGPh3cpT3,,all_relations
+wd:Q7251,P10899,,8421402,,all_relations
+wd:Q7251,P11120,,alan-turing,,all_relations
+wd:Q7251,P11182,,57058,,all_relations
+wd:Q7251,P11194,,people/alan-turing,,all_relations
+wd:Q7251,P11239,,0009552251,,all_relations
+wd:Q7251,P11249,,14069463,,all_relations
+wd:Q7251,P11408,,アラン・チューリング,,all_relations
+wd:Q7251,P11496,,1140000791880908032,,all_relations
+wd:Q7251,P1150,,SF 8465,,all_relations
+wd:Q7251,P11514,,t-iuring-alan-614cc6,,all_relations
+wd:Q7251,P1153,,24349971300,,all_relations
+wd:Q7251,P11686,,981058515637606706,,all_relations
+wd:Q7251,P1196,,Q10737,suicide,all_relations
+wd:Q7251,P1207,,n98045497,,all_relations
+wd:Q7251,P12086,,Alan_Turing,,all_relations
+wd:Q7251,P12385,,alan-mathison-turing,,all_relations
+wd:Q7251,P12458,,206441,,all_relations
+wd:Q7251,P12582,,20110803110135709,,all_relations
+wd:Q7251,P12597,,32659,,all_relations
+wd:Q7251,P1263,,952/000023883,,all_relations
+wd:Q7251,P1273,,a11455408,,all_relations
+wd:Q7251,P1280,,76161123,,all_relations
+wd:Q7251,P12800,,fr:Alan_Turing,,all_relations
+wd:Q7251,P1296,,0067958,,all_relations
+wd:Q7251,P13049,,118802976,,all_relations
+wd:Q7251,P1309,,Balis545582343,,all_relations
+wd:Q7251,P13166,,216876,,all_relations
+wd:Q7251,P1343,,Q136161453,"Do Plants Know Math?: Unwinding the Story of Plant Spirals, from Leonardo da Vinci to Now",all_relations
+wd:Q7251,P1343,,Q27638634,,all_relations
+wd:Q7251,P13591,,person/c1e1f725-3752-4349-963a-35e3a85c3548,,all_relations
+wd:Q7251,P13613,,195210,,all_relations
+wd:Q7251,P1368,,000054740,,all_relations
+wd:Q7251,P13834,,people/t/u.htm#turing-alan,,all_relations
+wd:Q7251,P13951,,288471,,all_relations
+wd:Q7251,P13951,,676194,,all_relations
+wd:Q7251,P1399,,Q5610496,gross indecency,all_relations
+wd:Q7251,P1412,,Q1860,English,all_relations
+wd:Q7251,P1415,,36578,,all_relations
+wd:Q7251,P1417,,biography/Alan-Turing,,all_relations
+wd:Q7251,P14178,,jn19990008646,,all_relations
+wd:Q7251,P1424,,Q120912950,Template:Alan Turing,all_relations
+wd:Q7251,P1430,,368,,all_relations
+wd:Q7251,P1477,,Alan Mathison Turing,,all_relations
+wd:Q7251,P1556,,turing.alan-m,,all_relations
+wd:Q7251,P1559,,Alan Mathison Turing,,all_relations
+wd:Q7251,P1563,,Turing,,all_relations
+wd:Q7251,P1580,,a1284742,,all_relations
+wd:Q7251,P1617,,9f6e0f1b-a370-4646-9335-7f2ea59f1f4d,,all_relations
+wd:Q7251,P1695,,a0000001184480,,all_relations
+wd:Q7251,P1741,,226316,,all_relations
+wd:Q7251,P1801,,http://commons.wikimedia.org/wiki/Special:FilePath/Alan%20Turing%20%285025990183%29.jpg,,all_relations
+wd:Q7251,P1816,,mp18700,,all_relations
+wd:Q7251,P1819,,I00586443,,all_relations
+wd:Q7251,P1830,,Q47451142,Alan Turing teddy bear,all_relations
+wd:Q7251,P1960,,VWCHlwkAAAAJ,,all_relations
+wd:Q7251,P2021,,5,,all_relations
+wd:Q7251,P2163,,117605,,all_relations
+wd:Q7251,P2188,,159,,all_relations
+wd:Q7251,P2381,,91808,,all_relations
+wd:Q7251,P2456,,t/AlanMTuring,,all_relations
+wd:Q7251,P2600,,6000000000688677702,,all_relations
+wd:Q7251,P2650,,Q11660,artificial intelligence,all_relations
+wd:Q7251,P2650,,Q833585,foundations of mathematics,all_relations
+wd:Q7251,P2650,,Q1166618,mathematical logic,all_relations
+wd:Q7251,P268,,12205670t,,all_relations
+wd:Q7251,P269,,030691621,,all_relations
+wd:Q7251,P271,,DA01256994,,all_relations
+wd:Q7251,P2889,,LK1H-F1D,,all_relations
+wd:Q7251,P2924,,4212813,,all_relations
+wd:Q7251,P2949,,Turing-3,,all_relations
+wd:Q7251,P3029,,F40547,,all_relations
+wd:Q7251,P3065,,A003915204,,all_relations
+wd:Q7251,P3123,,turing,,all_relations
+wd:Q7251,P3219,,alan-mathison-turing,,all_relations
+wd:Q7251,P3222,,alan-m-turing,,all_relations
+wd:Q7251,P3348,,183693,,all_relations
+wd:Q7251,P3365,,alan-mathison-turing,,all_relations
+wd:Q7251,P3417,,Alan-Turing,,all_relations
+wd:Q7251,P3430,,w65x59c7,,all_relations
+wd:Q7251,P345,,nm6290133,,all_relations
+wd:Q7251,P349,,00621580,,all_relations
+wd:Q7251,P3553,,19672873,,all_relations
+wd:Q7251,P3630,,104559,,all_relations
+wd:Q7251,P373,,Alan Turing,,all_relations
+wd:Q7251,P3846,,87097919113086,,all_relations
+wd:Q7251,P396,,MILV072363,,all_relations
+wd:Q7251,P3987,,53370,,all_relations
+wd:Q7251,P4012,,2262347,,all_relations
+wd:Q7251,P4252,,27529,,all_relations
+wd:Q7251,P4342,,Alan_Turing,,all_relations
+wd:Q7251,P4389,,cp37701,,all_relations
+wd:Q7251,P4431,,alan-turings-100th-birthday,,all_relations
+wd:Q7251,P451,,Q21693479,Christopher Morcom,all_relations
+wd:Q7251,P4527,,396925,,all_relations
+wd:Q7251,P4602,,1954-06-12T00:00:00Z,,all_relations
+wd:Q7251,P4619,,000196900,,all_relations
+wd:Q7251,P463,,Q123885,Royal Society,all_relations
+wd:Q7251,P4638,,p37471.htm#i374707,,all_relations
+wd:Q7251,P485,,Q2278254,Sherborne School,all_relations
+wd:Q7251,P485,,Q81165230,King's College Cambridge archive,all_relations
+wd:Q7251,P4955,,175270,,all_relations
+wd:Q7251,P4985,,3536694,,all_relations
+wd:Q7251,P5008,,Q5460604,Wikipedia:List of articles all languages should have,all_relations
+wd:Q7251,P5008,,Q6173448,Wikipedia:Vital articles/Level/4,all_relations
+wd:Q7251,P5008,,Q97285685,Wiki99/LGBT+,all_relations
+wd:Q7251,P5019,,turing-alan-mathison,,all_relations
+wd:Q7251,P5034,,KAC201624603,,all_relations
+wd:Q7251,P5063,,i97220,,all_relations
+wd:Q7251,P509,,Q883082,cyanide poisoning,all_relations
+wd:Q7251,P535,,12651680,,all_relations
+wd:Q7251,P5361,,TuringAlanMathison1912-1954,,all_relations
+wd:Q7251,P5375,,8168,,all_relations
+wd:Q7251,P5441,,"Turing,_Alan_Mathison",,all_relations
+wd:Q7251,P549,,8014,,all_relations
+wd:Q7251,P551,,Q122744,Maida Vale,all_relations
+wd:Q7251,P551,,Q213465,Guildford,all_relations
+wd:Q7251,P5587,,vs68cswd1fdccq5,,all_relations
+wd:Q7251,P5617,,alan-turing-15854,,all_relations
+wd:Q7251,P569,,1912-06-23T00:00:00Z,,all_relations
+wd:Q7251,P570,,1954-06-07T00:00:00Z,,all_relations
+wd:Q7251,P5731,,23081,,all_relations
+wd:Q7251,P5905,,4005-29980,,all_relations
+wd:Q7251,P6058,,personnage/wd/147690,,all_relations
+wd:Q7251,P6104,,Q8487137,WikiProject Mathematics,all_relations
+wd:Q7251,P6200,,c7z6el712kzt,,all_relations
+wd:Q7251,P6262,,es.lgbt:Alan_Turing,,all_relations
+wd:Q7251,P6262,,history-area:Alan_Turing,,all_relations
+wd:Q7251,P6262,,outlast:Alan_Turing,,all_relations
+wd:Q7251,P6262,,psychology:Alan_Turing,,all_relations
+wd:Q7251,P6262,,real-life-heroes:Alan_Turing,,all_relations
+wd:Q7251,P6385,,gumanitarnye_nauki/lingvistika/TYURING_ALAN_MATISON.html,,all_relations
+wd:Q7251,P6394,,a11796819,,all_relations
+wd:Q7251,P6394,,a11796820,,all_relations
+wd:Q7251,P641,,Q542,athletics,all_relations
+wd:Q7251,P646,,/m/0n00,,all_relations
+wd:Q7251,P648,,OL770877A,,all_relations
+wd:Q7251,P6640,,469856,,all_relations
+wd:Q7251,P6900,,アラン・チューリング,,all_relations
+wd:Q7251,P691,,jn19990008646,,all_relations
+wd:Q7251,P7029,,770159228,,all_relations
+wd:Q7251,P7029,,770159230,,all_relations
+wd:Q7251,P7293,,9810594755105606,,all_relations
+wd:Q7251,P7305,,3990107,,all_relations
+wd:Q7251,P734,,Q104650420,Turing,all_relations
+wd:Q7251,P735,,Q294833,Alan,all_relations
+wd:Q7251,P735,,Q134606297,Mathison,all_relations
+wd:Q7251,P737,,Q707155,Max Newman,all_relations
+wd:Q7251,P7400,,turingalanm,,all_relations
+wd:Q7251,P7666,,alan-mathison-turing,,all_relations
+wd:Q7251,P7699,,LNB:CjU+;=Bi,,all_relations
+wd:Q7251,P7775,,Alan_Turing,,all_relations
+wd:Q7251,P7781,,Q5610496,gross indecency,all_relations
+wd:Q7251,P7902,,118802976,,all_relations
+wd:Q7251,P7929,,p=alan;n=turing,,all_relations
+wd:Q7251,P7982,,62762,,all_relations
+wd:Q7251,P7993,,alan-mathison-turing,,all_relations
+wd:Q7251,P800,,Q197970,Turing completeness,all_relations
+wd:Q7251,P800,,Q189223,Turing test,all_relations
+wd:Q7251,P800,,Q309157,Church–Turing thesis,all_relations
+wd:Q7251,P800,,Q163310,Turing machine,all_relations
+wd:Q7251,P800,,Q480476,Bombe,all_relations
+wd:Q7251,P800,,Q622849,halting problem,all_relations
+wd:Q7251,P800,,Q1191836,probabilistic Turing machine,all_relations
+wd:Q7251,P800,,Q1527413,Turing degree,all_relations
+wd:Q7251,P800,,Q1190223,non-deterministic Turing machine,all_relations
+wd:Q7251,P800,,Q2703890,universal Turing machine,all_relations
+wd:Q7251,P800,,Q7661303,Symmetric Turing machine,all_relations
+wd:Q7251,P800,,Q20895966,Intelligent Machinery,all_relations
+wd:Q7251,P800,,Q772056,,all_relations
+wd:Q7251,P800,,Q20895949,,all_relations
+wd:Q7251,P800,,Q133854517,,all_relations
+wd:Q7251,P802,,Q249984,Robin Gandy,all_relations
+wd:Q7251,P8081,,B2089720,,all_relations
+wd:Q7251,P8094,,turinga,,all_relations
+wd:Q7251,P8168,,Q1350847,,all_relations
+wd:Q7251,P8179,,ncf12140243,,all_relations
+wd:Q7251,P8189,,987007268998905171,,all_relations
+wd:Q7251,P8309,,18-145783,,all_relations
+wd:Q7251,P8313,,Alan_M._Turing,,all_relations
+wd:Q7251,P8408,,AlanTuring,,all_relations
+wd:Q7251,P856,,http://www.turingarchive.org/,,all_relations
+wd:Q7251,P8612,,NA1673,,all_relations
+wd:Q7251,P863,,thinker/4038,,all_relations
+wd:Q7251,P864,,81100339134,,all_relations
+wd:Q7251,P8814,,11372493-n,,all_relations
+wd:Q7251,P8849,,77771528,,all_relations
+wd:Q7251,P8914,,174094,,all_relations
+wd:Q7251,P8947,,189707,,all_relations
+wd:Q7251,P9037,,d9bb7adf-e873-4dfa-a5e7-fea3a6deb04b,,all_relations
+wd:Q7251,P906,,254262,,all_relations
+wd:Q7251,P910,,Q9384007,Category:Alan Turing,all_relations
+wd:Q7251,P9171,,140801,,all_relations
+wd:Q7251,P9247,,167399,,all_relations
+wd:Q7251,P9346,,alan-turing,,all_relations
+wd:Q7251,P935,,Alan Turing,,all_relations
+wd:Q7251,P949,,000133188,,all_relations
+wd:Q7251,P950,,XX945020,,all_relations
+wd:Q7251,P9545,,234530,,all_relations
+wd:Q7251,P9621,,turing,,all_relations
+wd:Q7251,P973,,https://heritage.humanists.uk/alan-turing/,,all_relations
+wd:Q7251,P973,,https://www.nytimes.com/2019/06/05/obituaries/alan-turing-overlooked.html,,all_relations
+wd:Q7251,P973,,https://universityarchives.princeton.edu/2014/11/alan-turings-princeton-university-file-available-online/,,all_relations
+wd:Q7251,P973,,https://www.kings.cam.ac.uk/archive-centre/online-resources/online-exhibitions/alan-mathison-turing-1912-54,,all_relations
+wd:Q7251,P9918,,PE00110426,,all_relations
+wd:Q7251,P9964,,118802976,,all_relations
+wd:Q7251,P9984,,981058515637606706,,all_relations
+wd:Q7251,P214,,http://viaf.org/viaf/41887917,,all_relations
+wd:Q7251,P227,,https://d-nb.info/gnd/118802976,,all_relations
+wd:Q7251,P244,,http://id.loc.gov/authorities/names/n83171546,,all_relations
+wd:Q7251,P1006,,http://data.bibliotheken.nl/id/thes/p070580685,,all_relations
+wd:Q7251,P1015,,https://livedata.bibsys.no/authority/90064316,,all_relations
+wd:Q7251,P11496,,https://cir.nii.ac.jp/crid/1140000791880908032.rdf,,all_relations
+wd:Q7251,P1150,,http://rvk.uni-regensburg.de/nt/SF+8465,,all_relations
+wd:Q7251,P1415,,http://dx.doi.org/10.1093/ref:odnb/36578,,all_relations
+wd:Q7251,P1617,,http://www.bbc.co.uk/things/9f6e0f1b-a370-4646-9335-7f2ea59f1f4d#id,,all_relations
+wd:Q7251,P1741,,http://data.beeldengeluid.nl/gtaa/226316,,all_relations
+wd:Q7251,P2163,,http://id.worldcat.org/fast/117605,,all_relations
+wd:Q7251,P2456,,https://dblp.org/pid/t/AlanMTuring,,all_relations
+wd:Q7251,P268,,http://data.bnf.fr/ark:/12148/cb12205670t#about,,all_relations
+wd:Q7251,P269,,http://www.idref.fr/030691621/id,,all_relations
+wd:Q7251,P271,,https://ci.nii.ac.jp/author/DA01256994#entity,,all_relations
+wd:Q7251,P3348,,http://data.nlg.gr/resource/authority/A183693,,all_relations
+wd:Q7251,P349,,http://id.ndl.go.jp/auth/ndlna/00621580,,all_relations
+wd:Q7251,P4527,,http://data.parliament.uk/terms/396925,,all_relations
+wd:Q7251,P5034,,http://lod.nl.go.kr/resource/KAC201624603,,all_relations
+wd:Q7251,P5063,,http://globalwordnet.org/ili/i97220,,all_relations
+wd:Q7251,P5361,,https://bl.natbib-lod.org/wd-TuringAlanMathison1912-1954,,all_relations
+wd:Q7251,P5587,,https://libris.kb.se/vs68cswd1fdccq5#it,,all_relations
+wd:Q7251,P648,,http://openlibrary.org/works/OL770877A,,all_relations
+wd:Q7251,P8168,,Q1350847,,all_relations
+wd:Q7251,P8408,,http://kbpedia.org/kko/rc/AlanTuring,,all_relations
+wd:Q7251,P8814,,http://wordnet-rdf.princeton.edu/rdf/id/11372493-n,,all_relations
+wd:Q7251,P906,,http://libris.kb.se/resource/auth/254262,,all_relations
+wd:Q7251,P950,,https://datos.bne.es/resource/XX945020,,all_relations
+wd:Q7251,dateModified,,2026-03-23T20:58:25Z,,all_relations
+wd:Q7251,description,,United Kingdom karimba ŋun nyɛ doo,,all_relations
+wd:Q7251,description,,ಗಣಿತಜ್ಞ,,all_relations
+wd:Q7251,description,,matematikisto,,all_relations
+wd:Q7251,description,,britanski naučnik,,all_relations
+wd:Q7251,description,,brit matematikus,,all_relations
+wd:Q7251,description,,angla matematikisto,,all_relations
+wd:Q7251,description,,англійскі матэматык,,all_relations
+wd:Q7251,description,,ماطيماسيان و أنفورماتيسيان نڭليزي,,all_relations
+wd:Q7251,description,,nhà toán học người Anh (1912–1954),,all_relations
+wd:Q7251,description,,"matemático, filósofo y criptógrafo británico (1912-1954)",,all_relations
+wd:Q7251,description,,brittiläinen matemaatikko ja logiikan tutkija (1912–1954),,all_relations
+wd:Q7251,description,,"matematikari, filosofo eta kriptografo britainiarra (1912-1954)",,all_relations
+wd:Q7251,description,,లండన్ కు చెందిన కంప్యూటర్ శాస్త్రవేత్త,,all_relations
+wd:Q7251,description,,Ilmuwan komputer Inggris (1912–1954),,all_relations
+wd:Q7251,description,,"енглески математичар, логичар и криптограф",,all_relations
+wd:Q7251,description,,"Computer scientist, mathematician, and cryptographer",,all_relations
+wd:Q7251,description,,"angielski uczony i wojskowy, matematyk, informatyk i kryptolog",,all_relations
+wd:Q7251,description,,"matemático, cientista da computação, lógico e criptoanalista britânico (1912–1954)",,all_relations
+wd:Q7251,description,,"matemático, cientista da computação, lógico e criptoanalista britânico (1912–1954)",,all_relations
+wd:Q7251,description,,"matematician, decriptolog și informatician",,all_relations
+wd:Q7251,description,,"английский математик, логик, криптограф",,all_relations
+wd:Q7251,description,,"britu matematėks, luogėks, krėptuograps ė vainas dėdvīrės",,all_relations
+wd:Q7251,description,,"britský matematik, logik, kryptograf a vojnový hrdina",,all_relations
+wd:Q7251,description,,енглески информатичар (1912—1954),,all_relations
+wd:Q7251,description,,"brittisk datavetare, matematiker och ingenjör",,all_relations
+wd:Q7251,description,,"İngiliz matematikçi, bilgisayar bilimcisi ve kriptolog",,all_relations
+wd:Q7251,description,,"англійський математик, логік і криптограф",,all_relations
+wd:Q7251,description,,בריטישער מאטעמאטיקער און פון די ערפינדער פון קאמפיוטער וויסנשאפט,,all_relations
+wd:Q7251,description,,英國數學家、計算機科學家,,all_relations
+wd:Q7251,description,,英国数学家、逻辑学家、密码学家和计算机科学家,,all_relations
+wd:Q7251,description,,英国数学家、计算机科学家,,all_relations
+wd:Q7251,description,,英國數學家、電腦科學家,,all_relations
+wd:Q7251,description,,英國數學家、邏輯學家、密碼學家和電腦科學家,,all_relations
+wd:Q7251,description,,英國數學家、邏輯學家、密碼學家和電腦科學家,,all_relations
+wd:Q7251,description,,英国数学家、逻辑学家、密码学家和计算机科学家,,all_relations
+wd:Q7251,description,,英国数学家、逻辑学家、密码学家和计算机科学家,,all_relations
+wd:Q7251,description,,英國數學家、邏輯學家、密碼學家和電腦科學家,,all_relations
+wd:Q7251,description,,Engelse wiskundige en rekenaarwetenskaplike (1912–1954),,all_relations
+wd:Q7251,description,,عالِم رياضياتٍ وحاسوبٍ وعالمُ منطقٍ فضلًا عن كونهِ محلِّلَ شفراتٍ وفيلسوف وعالِم أحياءٍ رياضي بريطاني,,all_relations
+wd:Q7251,description,,"ангельскі матэматык, лёгік, крыптограф",,all_relations
+wd:Q7251,description,,"английски математик, криптоаналитик и информатик",,all_relations
+wd:Q7251,description,,"matemàtic, filòsof i criptògraf britànic",,all_relations
+wd:Q7251,description,,Alanu Turing,,all_relations
+wd:Q7251,description,,"britský matematik, logik, kryptoanalytik a informatik",,all_relations
+wd:Q7251,description,,"britisk informatiker, matematiker og ingeniør",,all_relations
+wd:Q7251,description,,"britischer Logiker, Mathematiker, Kryptoanalytiker und maßgeblicher Theoretiker der Informatik und Computertheorie (1912-1954)",,all_relations
+wd:Q7251,description,,"Βρετανός μαθηματικός και επιστήμονας της λογικής, της κρυπτανάλυσης και της πληροφορικής",,all_relations
+wd:Q7251,description,,English computer scientist (1912–1954),,all_relations
+wd:Q7251,description,,"British mathematician, logician, cryptanalyst, and computer scientist",,all_relations
+wd:Q7251,description,,"British mathematician, logician, cryptanalyst, and computer scientist",,all_relations
+wd:Q7251,description,,دانشمند کامپیوتر، رمزشکن، منطقدان و ریاضیدان بریتانیایی,,all_relations
+wd:Q7251,description,,mathématicien et cryptologue britannique (1912-1954),,all_relations
+wd:Q7251,description,,"matemático, filósofo e criptógrafo británico",,all_relations
+wd:Q7251,description,,"מתמטיקאי בריטי, ממניחי היסודות למדעי המחשב",,all_relations
+wd:Q7251,description,,"անգլիացի մաթեմատիկոս, տրամաբան, ծածկագրող",,all_relations
+wd:Q7251,description,,"Britaniko a matematiko, lohiko, kriptoanalista, ken sientista ti kompiuter",,all_relations
+wd:Q7251,description,,"matematico, logico e crittografo britannico, pioniere dell'informatica",,all_relations
+wd:Q7251,description,,イギリスの数学者、計算機科学者,,all_relations
+wd:Q7251,description,,"영국의 수학자, 논리학자, 암호해독학자, 컴퓨터 과학자",,all_relations
+wd:Q7251,description,,angļu datorzinātnieks,,all_relations
+wd:Q7251,description,,"англиски логичар, информатичар и криптограф",,all_relations
+wd:Q7251,description,,"britisk informatiker, matematiker og ingeniør",,all_relations
+wd:Q7251,description,,Brits wiskundige en computerpionier (1912–1954),,all_relations
+wd:Q7251,description,,"britisk informatikar, matematikar og ingeniør",,all_relations
+wd:Q7251,version,,2474903902,,all_relations
+wd:Q7251,ontology#identifiers,,168,,all_relations
+wd:Q7251,ontology#sitelinks,,187,,all_relations
+wd:Q7251,ontology#statements,,272,,all_relations
+wd:Q7251,rdf-schema#label,,অ্যালান টুরিং,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Тьюринг Алан,,all_relations
+wd:Q7251,rdf-schema#label,,آلان تيورنڭ,,all_relations
+wd:Q7251,rdf-schema#label,,jan Alan Tuwin,,all_relations
+wd:Q7251,rdf-schema#label,,Ալան Թիւրինկ,,all_relations
+wd:Q7251,rdf-schema#label,,ايلن ٽيورنگ,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,الان ٹورنگ,,all_relations
+wd:Q7251,rdf-schema#label,,آلن ټورینګ,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Алан Тьюринг,,all_relations
+wd:Q7251,rdf-schema#label,,Алан Тюрінґ,,all_relations
+wd:Q7251,rdf-schema#label,,एलेन ट्यूरिंग,,all_relations
+wd:Q7251,rdf-schema#label,,Алан Матисон Тьюринг,,all_relations
+wd:Q7251,rdf-schema#label,,ᱟᱞᱟᱱ ᱴᱭᱩᱨᱤᱝ,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alans Tiorėngs,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,ඇලන් ටියුරින්,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Mathison Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Алан Тјуринг,,all_relations
+wd:Q7251,rdf-schema#label,,Алан Тјуринг,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,அலன் டூரிங்,,all_relations
+wd:Q7251,rdf-schema#label,,అలాన్ ట్యూరింగ్,,all_relations
+wd:Q7251,rdf-schema#label,,Алан Тюринг,,all_relations
+wd:Q7251,rdf-schema#label,,แอลัน ทัวริง,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Tyuring,,all_relations
+wd:Q7251,rdf-schema#label,,Алан Тюрінг,,all_relations
+wd:Q7251,rdf-schema#label,,ایلن تورنگ,,all_relations
+wd:Q7251,rdf-schema#label,,Tyuring,,all_relations
+wd:Q7251,rdf-schema#label,,Tjuring Alan,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,艾伦·图灵,,all_relations
+wd:Q7251,rdf-schema#label,,ალან ტიურინგი,,all_relations
+wd:Q7251,rdf-schema#label,,עלן טיורינג,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,圖靈,,all_relations
+wd:Q7251,rdf-schema#label,,艾倫·圖靈,,all_relations
+wd:Q7251,rdf-schema#label,,艾伦·图灵,,all_relations
+wd:Q7251,rdf-schema#label,,艾伦·图灵,,all_relations
+wd:Q7251,rdf-schema#label,,艾倫·圖靈,,all_relations
+wd:Q7251,rdf-schema#label,,艾倫圖靈,,all_relations
+wd:Q7251,rdf-schema#label,,艾倫·圖靈,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,آلان تورنغ,,all_relations
+wd:Q7251,rdf-schema#label,,الان تورينج,,all_relations
+wd:Q7251,rdf-schema#label,,এলান ট্যুৰিং,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Türinq,,all_relations
+wd:Q7251,rdf-schema#label,,آلن تورینق,,all_relations
+wd:Q7251,rdf-schema#label,,Алан Тьюринг,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Алан Матысан Цьюрынг,,all_relations
+wd:Q7251,rdf-schema#label,,Алан Т’юрынг,,all_relations
+wd:Q7251,rdf-schema#label,,Алън Тюринг,,all_relations
+wd:Q7251,rdf-schema#label,,एलन ट्यूरिंग,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Алан Тюринг,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,"Тьюринг, Алан",,all_relations
+wd:Q7251,rdf-schema#label,,ئەلن تیورینگ,,all_relations
+wd:Q7251,rdf-schema#label,,Alanu Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Tyuring,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Тьюринг Алан,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing ye nye esia,,all_relations
+wd:Q7251,rdf-schema#label,,Άλαν Τούρινγκ,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,آلن تورینگ,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,圖靈,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,ઍલન ટ્યુરિંગ,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,אלן טיורינג,,all_relations
+wd:Q7251,rdf-schema#label,,एलेन ट्यूरिंग,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Ալան Թյուրինգ,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,アラン・チューリング,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,.alan turin,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,ალან ტიურინგი,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Алан Тьюринг,,all_relations
+wd:Q7251,rdf-schema#label,,អាឡាន ធួរីង,,all_relations
+wd:Q7251,rdf-schema#label,,ಅಲೆನ್ ಟ್ಯೂರಿಂಗ್,,all_relations
+wd:Q7251,rdf-schema#label,,앨런 튜링,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Алан Түриң,,all_relations
+wd:Q7251,rdf-schema#label,,Alanus Mathison Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan M. Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alans Tjūrings,,all_relations
+wd:Q7251,rdf-schema#label,,艾倫圖靈,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,एलेन ट्युरिङ,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Алан Тјуринг,,all_relations
+wd:Q7251,rdf-schema#label,,അലൻ ട്യൂറിംഗ്,,all_relations
+wd:Q7251,rdf-schema#label,,Алан Матисон Тюринг,,all_relations
+wd:Q7251,rdf-schema#label,,ॲलन ट्युरिंग,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,အလန် ကျူးရင်း,,all_relations
+wd:Q7251,rdf-schema#label,,آلن تورینگ,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,एलेन त्युरिङ्ग,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,rdf-schema#label,,ଆଲାନ ଟ୍ୟୁରିଙ୍ଗ,,all_relations
+wd:Q7251,rdf-schema#label,,Алан Тьюринг,,all_relations
+wd:Q7251,rdf-schema#label,,ਅਲਾਨ ਟੂਰਿੰਗ,,all_relations
+wd:Q7251,rdf-schema#label,,Alan Turing,,all_relations
+wd:Q7251,core#altLabel,,Turing,,all_relations
+wd:Q7251,core#altLabel,,Turing,,all_relations
+wd:Q7251,core#altLabel,,图灵,,all_relations
+wd:Q7251,core#altLabel,,圖靈,,all_relations
+wd:Q7251,core#altLabel,,圖靈,,all_relations
+wd:Q7251,core#altLabel,,Alan M. Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan M. Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,"Тьюринг, Алан",,all_relations
+wd:Q7251,core#altLabel,,"Тьюринг, Алан Матисон",,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Tiorėngs,,all_relations
+wd:Q7251,core#altLabel,,Alan Matison Tjuring,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan M. Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Алан Матісон Тюрінг,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,圖靈,,all_relations
+wd:Q7251,core#altLabel,,艾伦·图灵,,all_relations
+wd:Q7251,core#altLabel,,阿兰·图灵,,all_relations
+wd:Q7251,core#altLabel,,阿兰·麦席森·图灵,,all_relations
+wd:Q7251,core#altLabel,,涂林,,all_relations
+wd:Q7251,core#altLabel,,圖靈,,all_relations
+wd:Q7251,core#altLabel,,涂林,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,آلان تورنج,,all_relations
+wd:Q7251,core#altLabel,,آلان تورينج,,all_relations
+wd:Q7251,core#altLabel,,آلان تورينغ,,all_relations
+wd:Q7251,core#altLabel,,الن تيورنغ,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Алан Цьюрынг,,all_relations
+wd:Q7251,core#altLabel,,Алан Цюрынг,,all_relations
+wd:Q7251,core#altLabel,,Т'юрынг,,all_relations
+wd:Q7251,core#altLabel,,Элан Т'юрынг,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,A. M. Turing,,all_relations
+wd:Q7251,core#altLabel,,A.M. Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan M. Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,AM Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Turing,,all_relations
+wd:Q7251,core#altLabel,,Άλαν Μάθισον Τούρινγκ,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathieson Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,A. M. Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan M. Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan M. Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan M. Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Ա․ Թյուրինգ,,all_relations
+wd:Q7251,core#altLabel,,Ալան Մ․ Թյուրինգ,,all_relations
+wd:Q7251,core#altLabel,,Alan M. Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathieson Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,アラン・テューリング,,all_relations
+wd:Q7251,core#altLabel,,alan turin,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,앨런 매티슨 튜링,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,A. M. Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,Alan Mathison Turing,,all_relations
+wd:Q7251,core#altLabel,,"Тьюринг, Алан",,all_relations
+wd:Q7251,P127,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P138,,,,reverse_relations
+wd:Q7251,P178,,,,reverse_relations
+wd:Q7251,P178,,,,reverse_relations
+wd:Q7251,P180,,,,reverse_relations
+wd:Q7251,P180,,,,reverse_relations
+wd:Q7251,P180,,,,reverse_relations
+wd:Q7251,P180,,,,reverse_relations
+wd:Q7251,P180,,,,reverse_relations
+wd:Q7251,P180,,,,reverse_relations
+wd:Q7251,P184,,,,reverse_relations
+wd:Q7251,P184,,,,reverse_relations
+wd:Q7251,P185,,,,reverse_relations
+wd:Q7251,P40,,,,reverse_relations
+wd:Q7251,P40,,,,reverse_relations
+wd:Q7251,P50,,,,reverse_relations
+wd:Q7251,P50,,,,reverse_relations
+wd:Q7251,P61,,,,reverse_relations
+wd:Q7251,P61,,,,reverse_relations
+wd:Q7251,P61,,,,reverse_relations
+wd:Q7251,P61,,,,reverse_relations
+wd:Q7251,P61,,,,reverse_relations
+wd:Q7251,P61,,,,reverse_relations
+wd:Q7251,P61,,,,reverse_relations
+wd:Q7251,P1038,,,,reverse_relations
+wd:Q7251,P1066,,,,reverse_relations
+wd:Q7251,P1074,,,,reverse_relations
+wd:Q7251,P1269,,,,reverse_relations
+wd:Q7251,P1423,,,,reverse_relations
+wd:Q7251,P1855,,,,reverse_relations
+wd:Q7251,P1855,,,,reverse_relations
+wd:Q7251,P301,,,,reverse_relations
+wd:Q7251,P3342,,,,reverse_relations
+wd:Q7251,P3342,,,,reverse_relations
+wd:Q7251,P451,,,,reverse_relations
+wd:Q7251,P547,,,,reverse_relations
+wd:Q7251,P547,,,,reverse_relations
+wd:Q7251,P547,,,,reverse_relations
+wd:Q7251,P674,,,,reverse_relations
+wd:Q7251,P674,,,,reverse_relations
+wd:Q7251,P737,,,,reverse_relations
+wd:Q7251,P737,,,,reverse_relations
+wd:Q7251,P737,,,,reverse_relations
+wd:Q7251,P737,,,,reverse_relations
+wd:Q7251,P802,,,,reverse_relations
+wd:Q7251,P8403,,,,reverse_relations
+wd:Q7251,P921,,,,reverse_relations
+wd:Q7251,P921,,,,reverse_relations
+wd:Q7251,P921,,,,reverse_relations
+wd:Q7251,P921,,,,reverse_relations
+wd:Q7251,P921,,,,reverse_relations
+wd:Q7251,P921,,,,reverse_relations
+wd:Q7251,P921,,,,reverse_relations
+wd:Q7251,P921,,,,reverse_relations
