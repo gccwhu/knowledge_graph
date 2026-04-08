@@ -52,3 +52,10 @@ package-lock.json
 yarn.lock
 # Local Environment Files
 *.local
+# Claude
+.claude/
+# data
+data/
+docs/
+CLAUDE.md
+knowledge_graph_report.txt

@@ -1,108 +1,214 @@
+#!/usr/bin/env python3
 """
-图灵知识图谱构建主程序
-协调所有模块，完成数据获取、转换和保存
+Knowledge Graph Builder v2.0 - Main Entry Point
+
+Usage:
+    python main.py                    # Resume from existing artifacts
+    python main.py --refresh           # Re-run everything
+    python main.py --refresh ner coreference   # Re-run only specific phases
+    python main.py --help
+
+Phases: acquisition, processing, ner, coreference, relation,
+        fusion, dedup, visualize
 """
 
 import sys
-from fetch_turing_data import fetch_all_turing_data
-from data_converter import convert_to_jsonld, convert_to_simple_json, extract_unique_entities
-from save_data import save_all_formats
+import time
+import argparse
+from pathlib import Path
+
+from kg_builder.utils.logger import setup_global_logging, get_logger
+from kg_builder.pipeline import KnowledgeGraphPipeline, PipelinePhase
+
+setup_global_logging(log_file="logs/kg_builder.log")
+logger = get_logger(__name__)
+
+
+def parse_args():
+    parser = argparse.ArgumentParser(
+        description="Knowledge Graph Builder v2.0",
+        formatter_class=argparse.RawDescriptionHelpFormatter,
+        epilog=__doc__,
+    )
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument(
+        "--refresh", "-r",
+        nargs="*",
+        default=None,
+        metavar="PHASE",
+        help=(
+            "Re-run specified phase(s). With no arguments, refreshes all phases. "
+            "Without this flag the pipeline resumes from existing artifacts."
+        ),
+    )
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Show which phases would run without executing them.",
+    )
+    return parser.parse_args()
+
+
+def plan_run(pipeline: KnowledgeGraphPipeline, force_refresh) -> dict:
+    """Show what would run without executing."""
+    plans = {}
+    all_phases = PipelinePhase.all()
+
+    if "all" in (force_refresh or []):
+        refresh_set = set(all_phases)
+    else:
+        refresh_set = set(force_refresh or [])
+
+    for phase in all_phases:
+        skipped = phase not in refresh_set and pipeline._artifacts_exist(phase)
+        plans[phase] = "SKIP" if skipped else "RUN"
+
+    return plans
 
 
 def main():
-    """
-    主执行流程
-    """
-    print("\n" + "=" * 70)
-    print("  图灵知识图谱构建工具")
-    print("  Alan Turing Knowledge Graph Builder")
-    print("=" * 70 + "\n")
+    args = parse_args()
+
+    # Resolve force_refresh
+    if args.refresh is None:
+        force_refresh = None  # Resume: skip phases with existing artifacts
+    elif len(args.refresh) == 0:
+        force_refresh = {"all"}  # --refresh with no args = full refresh
+    else:
+        force_refresh = set(args.refresh)
+
+    logger.info("=" * 70)
+    logger.info("Knowledge Graph Builder v2.0")
+    logger.info("=" * 70)
 
     try:
-        # 阶段1: 获取原始数据
-        print("[阶段 1/3] 从Wikidata获取数据...\n")
-        raw_data = fetch_all_turing_data()
+        from kg_builder.config import KGConfig
+        from kg_builder.pipeline import PHASE_ARTIFACTS
 
-        if raw_data["total_triples"] == 0:
-            print("\n⚠ 警告: 未获取到任何三元组数据！")
-            print("请检查网络连接或SPARQL查询是否正确。")
-            return 1
+        config = KGConfig.from_file("config.py")
+        logger.info("  Configuration loaded and validated")
 
-        # 阶段2: 数据转换
-        print("\n" + "=" * 70)
-        print("[阶段 2/3] 转换数据格式...\n")
+        config.ensure_directories()
 
-        # 转换为JSON-LD
-        jsonld_data = convert_to_jsonld(raw_data)
-        print("[OK] JSON-LD转换完成")
-        print(f"  图节点数: {len(jsonld_data['@graph'])}")
-        print(f"  主体: {jsonld_data['@metadata']['subjectLabel']}")
-        print(f"  总三元组: {jsonld_data['@metadata']['totalTriples']}")
-        print(f"  唯一属性: {jsonld_data['@metadata']['uniqueProperties']}")
+        # Dry run — show plan
+        if args.dry_run:
+            pipeline = KnowledgeGraphPipeline(config)
+            plans = plan_run(pipeline, force_refresh)
+            logger.info("\nDry-run plan:")
+            for phase, action in plans.items():
+                artifacts = PHASE_ARTIFACTS.get(phase, [])
+                exists = "EXISTS" if pipeline._artifacts_exist(phase) else "MISSING"
+                logger.info(f"  [{action:4s}] {phase:15s}  ({exists})")
+            logger.info(
+                "\nRun without --dry-run to execute. "
+                "Use --refresh [phase...] to force specific phases."
+            )
+            return 0
 
-        # 转换为简化JSON
-        simple_json = convert_to_simple_json(raw_data)
-        print("[OK] 简化JSON转换完成")
+        pipeline = KnowledgeGraphPipeline(config)
 
-        # 提取唯一实体
-        entities = extract_unique_entities(raw_data["triples"])
-        print(f"[OK] 提取到 {len(entities)} 个唯一实体")
+        logger.info(f"\nPipeline mode: {'FULL REFRESH' if force_refresh == {'all'} else 'RESUME'}")
+        if force_refresh and force_refresh != {"all"}:
+            logger.info(f"Force-refresh phases: {', '.join(sorted(force_refresh))}")
 
-        # 阶段3: 保存数据
-        print("\n" + "=" * 70)
-        print("[阶段 3/3] 保存数据文件...\n")
+        start_time = time.time()
+        result = pipeline.run_full_pipeline(force_refresh=force_refresh or set())
+        elapsed = time.time() - start_time
 
-        # 保存所有格式
-        success = save_all_formats(jsonld_data, raw_data["triples"])
+        # Report
+        stats = result['statistics']
+        skipped = result.get('phases_skipped', 0)
 
-        # 额外保存简化JSON
-        try:
-            import os
-            simple_json_path = os.path.join(".", "turing_knowledge_graph_simple.json")
-            with open(simple_json_path, 'w', encoding='utf-8') as f:
-                import json
-                json.dump(simple_json, f, ensure_ascii=False, indent=2)
-            print("[OK] 简化JSON已保存到: turing_knowledge_graph_simple.json")
-        except Exception as e:
-            print(f"[ERROR] 保存简化JSON失败: {str(e)}")
+        logger.info("\n" + "=" * 70)
+        logger.info("Results")
+        logger.info("=" * 70)
+        logger.info(f"  Execution time : {elapsed/60:.2f} minutes")
+        logger.info(f"  Phases skipped  : {skipped}")
+        logger.info(f"  Pages crawled   : {stats.get('pages_crawled', 0)}")
+        logger.info(f"  NER entities    : {stats.get('total_entities_ner', 0)}")
+        logger.info(f"  LLM triples     : {stats.get('llm_extracted_triples', 0)}")
+        logger.info(f"  Final triples   : {stats.get('final_triples', 0)}")
+        logger.info(f"  Unique entities : {stats.get('total_unique_entities', 0)}")
+        logger.info(f"  SPARQL triples  : {stats.get('sparql_triples', 0)}")
 
-        # 保存实体列表
-        try:
-            entities_path = os.path.join(".", "turing_entities.json")
-            with open(entities_path, 'w', encoding='utf-8') as f:
-                json.dump(entities, f, ensure_ascii=False, indent=2, sort_keys=True)
-            print("[OK] 实体列表已保存到: turing_entities.json")
-        except Exception as e:
-            print(f"[ERROR] 保存实体列表失败: {str(e)}")
+        logger.info("\nGenerated files:")
+        for f in result['output_files']:
+            logger.info(f"  - {f}")
 
-        # 完成总结
-        print("\n" + "=" * 70)
-        print("  构建完成！")
-        print("=" * 70)
-        print("\n生成的文件:")
-        print("  - turing_knowledge_graph.json        (JSON-LD格式，主文件)")
-        print("  - turing_knowledge_graph_simple.json (简化JSON，按属性分组)")
-        print("  - turing_triples.csv                 (三元组CSV格式)")
-        print("  - turing_entities.json               (唯一实体列表)")
-        print("  - turing_kg_statistics.txt           (统计报告)")
-        print("\n可以进一步处理这些数据进行:")
-        print("  - 知识图谱可视化（使用Gephi、Cytoscape等工具）")
-        print("  - 导入图数据库（Neo4j、GraphDB等）")
-        print("  - 进一步的SPARQL查询和分析")
-        print("\n" + "=" * 70 + "\n")
+        generate_final_report(result)
 
-        return 0 if success else 1
+        logger.info("\nNext steps:")
+        logger.info("  1. Open 'knowledge_graph.html' in a web browser")
+        logger.info("  2. Toggle 简略/完整 mode in the top-right corner")
+        logger.info("  3. Use 'knowledge_graph.jsonld' for semantic web applications")
 
+        return 0
+
+    except ImportError as e:
+        logger.error(f"\nImport error: {e}")
+        logger.error("Make sure all dependencies are installed:")
+        logger.error("  pip install -r requirements.txt")
+        logger.error("  python -m spacy download en_core_web_lg")
+        return 1
     except KeyboardInterrupt:
-        print("\n[WARNING] 程序被用户中断")
+        logger.warning("\nPipeline interrupted by user (Ctrl+C)")
         return 130
     except Exception as e:
-        print(f"\n[ERROR] 程序执行失败: {str(e)}")
-        import traceback
-        traceback.print_exc()
+        logger.error(f"\nPipeline failed: {e}", exc_info=True)
         return 1
 
 
+def generate_final_report(result: dict):
+    """Write a human-readable statistics report."""
+    stats = result.get('statistics', {})
+
+    lines = [
+        "=" * 70,
+        "KNOWLEDGE GRAPH STATISTICS REPORT",
+        "=" * 70,
+        f"Generated: {time.strftime('%Y-%m-%d %H:%M:%S')}",
+        f"Execution time: {result.get('execution_time_seconds', 0)/60:.2f} minutes",
+        f"Phases skipped: {result.get('phases_skipped', 0)}",
+        "",
+        "DATA SUMMARY",
+        "-" * 70,
+        f"Wikipedia pages crawled:     {stats.get('pages_crawled', 0):>6}",
+        f"Documents processed:         {stats.get('documents_processed', 0):>6}",
+        f"NER entities identified:    {stats.get('total_entities_ner', 0):>6}",
+        "",
+        "KNOWLEDGE GRAPH",
+        "-" * 70,
+        f"Final triples:               {stats.get('final_triples', 0):>6}",
+        f"Unique entities:             {stats.get('total_unique_entities', 0):>6}",
+        "",
+        "DATA SOURCES",
+        "-" * 70,
+        f"From SPARQL (Wikidata):      {stats.get('sparql_triples', 0):>6}",
+        f"From LLM extraction:         {stats.get('llm_triples', 0):>6}",
+        "",
+        "ENTITY TYPES (from NER)",
+        "-" * 70,
+    ]
+
+    for etype, count in sorted(
+            [(k, v) for k, v in stats.get('entity_types', {}).items() if k],
+            key=lambda x: -x[1]
+    )[:10]:
+        lines.append(f"  {etype:15s}: {count:>6}")
+
+    lines.extend(["", "TOP PREDICATES", "-" * 70])
+
+    for pred, count in sorted(stats.get('predicates', {}).items(), key=lambda x: -x[1])[:15]:
+        display = pred.replace('wdt:', '').replace('wd:', '')
+        lines.append(f"  {display[:30]:30s}: {count:>6}")
+
+    lines.extend(["", "=" * 70])
+
+    report_file = "knowledge_graph_report.txt"
+    Path(report_file).write_text('\n'.join(lines), encoding='utf-8')
+    print('\n'.join(lines))
+    logger.info(f"\nDetailed report saved: {report_file}")
+
+
 if __name__ == "__main__":
-    exit_code = main()
-    sys.exit(exit_code)
+    sys.exit(main())
